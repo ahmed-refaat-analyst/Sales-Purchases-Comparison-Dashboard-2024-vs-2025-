@@ -10,10 +10,8 @@
 
 ---
 
-## 🎥 Video Demo
-Click to download/view the dashboard walkthrough:
-
-**▶️ Sales and Purchasing.mp4**
+## 🎥 Project Video
+[▶️ Watch Project Demo](Sales%20and%20Purchasing.mp4)
 
 ---
 
